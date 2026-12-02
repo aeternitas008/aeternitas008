@@ -14,37 +14,25 @@ I also have experience with Docker, Kubernetes, and OpenShift. I like understand
 - **CI/CD:** GitHub Actions, GitLab CI
 - **API Documentation:** Swagger / OpenAPI
 
-## 📂 Selected Projects
+## 📂 What I'm Building
 
-### [Expense Tracker API](https://github.com/aeternitas008/ExpenseTrackerApi)
+### [Mira · AI Tutor](https://github.com/aeternitas008/ai-tutor)
 
-A REST API for tracking personal expenses.
+An English practice companion that runs locally. Mira combines a Spring Boot backend with Qwen through Ollama, Whisper for speech recognition, and Piper for spoken replies. You can chat, practice by voice, get grammar feedback, and build a personal learning roadmap from a short writing assessment.
 
-- JWT authentication and authorization
-- Create, view, update, and delete transactions
-- Interactive API documentation with Swagger UI
+**Built with:** Java, Spring Boot, JavaScript, Python, Ollama, Whisper, Piper
 
-**Built with:** Java, Spring Boot, PostgreSQL, JPA, JWT, Swagger
+### [Achievement](https://github.com/aeternitas008/Achievement)
 
-### [Inventory Manager](https://github.com/aeternitas008/InventoryManager)
+A mobile diary for daily exercise and habits. Track your own metrics, set goals, and explore progress over time — with Excel import and export for moving your history between the app and a spreadsheet. Data stays on the device.
 
-An Android app for managing inventory with barcode scanning.
+**Built with:** TypeScript, React Native, Expo, AsyncStorage, SheetJS
 
-- Barcode scanning with Google ML Kit
-- Inventory management backed by an external PostgreSQL database
-- A simple interface for everyday inventory tasks
+### [Shop API](https://github.com/aeternitas008/ShopAPI)
 
-**Built with:** Java, Android SDK, Google ML Kit, PostgreSQL, JDBC
+A Java backend for managing customers, suppliers, products, and product images. It brings together REST endpoints, input validation, pagination, and API documentation using Spring and PostgreSQL.
 
-### [Shop API](https://github.com/aeternitas008/ShopApi)
-
-A REST API for managing a shop's core data and operations.
-
-- Manage customers, suppliers, and products
-- Upload and store product images
-- Explore API endpoints through OpenAPI documentation
-
-**Built with:** Java, Spring Boot, Spring MVC, Spring Data JPA, PostgreSQL, Maven, OpenAPI
+**Built with:** Java, Spring Boot, Spring Data JPA, PostgreSQL, Maven, OpenAPI
 
 ## 💬 Let's Talk About
 
