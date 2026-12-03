@@ -21,10 +21,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@e867442cca6115477f84d4b8c37dc6f340df6dbe # v6
+      - uses: actions/checkout@v6
 
       - name: Generate GitHub stats
-        uses: stats-organization/github-readme-stats-action@d23441a48e516b6c34aea4fa41551a30e30af803 # v2
+        uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
           options: username=${{ github.repository_owner }}&show_icons=true&theme=github_dark&hide_border=true
@@ -33,7 +33,7 @@ jobs:
           fail_on_error: 'true'
 
       - name: Generate most used languages
-        uses: stats-organization/github-readme-stats-action@d23441a48e516b6c34aea4fa41551a30e30af803 # v2
+        uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
           options: username=${{ github.repository_owner }}&layout=compact&theme=github_dark&hide_border=true
