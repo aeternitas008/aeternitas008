@@ -40,9 +40,9 @@ Java, Spring, REST API design, databases, or deploying applications with contain
 
 ## 📊 GitHub & LeetCode
 
-[![Artur's GitHub stats](https://github-readme-stats.vercel.app/api?username=aeternitas008&show_icons=true&theme=github_dark&hide_border=true)](https://github.com/aeternitas008)
+[![Artur's GitHub stats](./profile/stats.svg)](https://github.com/aeternitas008)
 
-[![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aeternitas008&layout=compact&theme=github_dark&hide_border=true)](https://github.com/aeternitas008?tab=repositories)
+[![Most used languages](./profile/top-langs.svg)](https://github.com/aeternitas008?tab=repositories)
 
 [![LeetCode stats](https://leetcard.jacoblin.cool/aeternitas008?theme=dark&font=Ubuntu)](https://leetcode.com/aeternitas008/)
 
